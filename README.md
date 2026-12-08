@@ -3,7 +3,7 @@
 Think you know your flags? **Flag Quiz** is a fast, fun trivia game that tests your world geography knowledge with quick rounds, daily challenges, and streak tracking—covering all **193 countries** across every continent.
 
 
-[![Download on Google Play](https://shields.io)](https://google.com)
+[![Download on Google Play](https://shields.io)](https://play.google.com/store/apps/details?id=com.yung.flagquiz)
 ![Platform](https://shields.io)
 
 
